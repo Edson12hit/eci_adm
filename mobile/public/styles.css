@@ -3559,3 +3559,16 @@ section.bg-\#082567 [class*="bg-"],
 .h-full {
   height: 100% !important;
 }
+/* Foto do presidente e cartões da Diretoria */
+main img {
+  max-width: 100%;
+  height: auto;
+}
+
+main [class*="aspect-"] img,
+main .space-y-6 > div img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  display: block !important;
+}
