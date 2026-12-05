@@ -3686,3 +3686,19 @@ main .lg\:w-2\/5 {
 main .material-symbols-outlined {
   color: rgba(148, 163, 184, 0.25) !important;
 }
+/* Ajuste da barra dourada do topo e da borda cinza no quadro do presidente */
+.page-header [class*="bg-secondary-container"],
+.page-header hr {
+  width: 6rem !important;
+  max-width: 6rem !important;
+  height: 3px !important;
+  margin-top: 0.65rem !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  background-color: #fccc00 !important;
+}
+
+/* Borda cinza suave no quadro principal do presidente */
+main section > div.bg-white.rounded-2xl {
+  border: 1px solid #e5e7eb !important;
+}
