@@ -213,13 +213,14 @@ export function WebReferencePage({ slug = 'index' }: { slug?: string }) {
       props.onKeyDown = (event: KeyboardEvent) => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); void copyPix(); } };
     }
 
-    const renderedChildren = children.map((child, index) => render(child, `${key}-${index}`, sharedHeader));
-    if (className.includes('site-header-main')) {
+       const renderedChildren = children.map((child, index) => render(child, `${key}-${index}`, sharedHeader));
+    if (slug === 'index' && className.includes('site-header-main')) {
       renderedChildren.push(createElement('a', { key: `${key}-admin`, href: '/login.html', className: 'react-admin-entry', title: 'Entrar na área administrativa' }, 'Área administrativa'));
     }
-    if (className.includes('mobile-menu-inner')) {
+    if (slug === 'index' && className.includes('mobile-menu-inner')) {
       renderedChildren.push(createElement('a', { key: `${key}-admin`, href: '/login.html', className: 'mobile-menu-link' }, 'Área administrativa'));
     }
+
     if (className.includes('select-all') && pixCopied) renderedChildren.push(createElement('span', { key: `${key}-copied`, role: 'status', style: { marginLeft: '0.5rem', color: '#059669' } }, 'Copiado!'));
     // Sem loading="lazy", o React gera um <link rel="preload"> para cada <img> no HTML estático.
     if (tag === 'img' && !/\b(site-brand-logo|hero-image)\b/.test(className)) { props.loading = 'lazy'; props.decoding = 'async'; }
