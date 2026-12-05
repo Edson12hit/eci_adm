@@ -213,13 +213,14 @@ export function WebReferencePage({ slug = 'index' }: { slug?: string }) {
       props.onKeyDown = (event: KeyboardEvent) => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); void copyPix(); } };
     }
 
-    const renderedChildren = children.map((child, index) => render(child, `${key}-${index}`, sharedHeader));
+       const renderedChildren = children.map((child, index) => render(child, `${key}-${index}`, sharedHeader));
     if (slug === 'index' && className.includes('site-header-main')) {
       renderedChildren.push(createElement('a', { key: `${key}-admin`, href: '/login.html', className: 'react-admin-entry', title: 'Entrar na área administrativa' }, 'Área administrativa'));
     }
     if (slug === 'index' && className.includes('mobile-menu-inner')) {
       renderedChildren.push(createElement('a', { key: `${key}-admin`, href: '/login.html', className: 'mobile-menu-link' }, 'Área administrativa'));
     }
+
     if (className.includes('select-all') && pixCopied) renderedChildren.push(createElement('span', { key: `${key}-copied`, role: 'status', style: { marginLeft: '0.5rem', color: '#059669' } }, 'Copiado!'));
     // Sem loading="lazy", o React gera um <link rel="preload"> para cada <img> no HTML estático.
     if (tag === 'img' && !/\b(site-brand-logo|hero-image)\b/.test(className)) { props.loading = 'lazy'; props.decoding = 'async'; }
@@ -248,7 +249,6 @@ export function WebReferencePage({ slug = 'index' }: { slug?: string }) {
       <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
       <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet" />
       <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
-      <script src="https://cdn.tailwindcss.com"></script>
       {!page.styles.includes('/styles.css') && <link rel="stylesheet" href="/styles.css" />}
       {page.styles.map(href => <link key={href} rel="stylesheet" href={href} />)}
       <link rel="stylesheet" href="/site-react.css" />
@@ -260,4 +260,3 @@ export function WebReferencePage({ slug = 'index' }: { slug?: string }) {
     <WebAccessibility />
   </>;
 }
-
