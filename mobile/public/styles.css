@@ -3702,3 +3702,62 @@ main .material-symbols-outlined {
 main section > div.bg-white.rounded-2xl {
   border: 1px solid #e5e7eb !important;
 }
+/* Ajustes para Comissão Técnica (Treinadores / Auxiliares) e cartões com escudo */
+main .bg-gray-200 {
+  background-color: #e5e7eb !important;
+}
+
+main .opacity-10,
+main .opacity-15,
+main .opacity-20 {
+  opacity: 0.14 !important;
+}
+
+main .object-contain {
+  object-fit: contain !important;
+}
+
+/* Linha dourada curta e centrada abaixo dos títulos de secção (TREINADORES, AUXILIARES, etc.) */
+main .text-center > div[class*="bg-secondary-container"],
+main .text-center > div[class*="bg-[#fccc00]"],
+main .text-center > div[class*="bg-[#ffcc00]"],
+main .text-center > hr {
+  width: 4.5rem !important;
+  max-width: 4.5rem !important;
+  height: 3px !important;
+  margin: 0.5rem auto 0.75rem !important;
+  background-color: #fccc00 !important;
+}
+
+/* Selos (badges) de categoria e licença */
+main .rounded {
+  border-radius: 0.375rem !important;
+}
+
+main .bg-gray-100 {
+  background-color: #f3f4f6 !important;
+}
+
+main .border-gray-200 {
+  border-color: #e5e7eb !important;
+}
+
+main .px-2\.5,
+main .px-3 {
+  padding-left: 0.75rem !important;
+  padding-right: 0.75rem !important;
+}
+
+main .py-1 {
+  padding-top: 0.25rem !important;
+  padding-bottom: 0.25rem !important;
+}
+
+/* Limita a largura máxima da grade para não esticar demais no ecrã */
+main .max-w-5xl {
+  max-width: 64rem !important;
+}
+
+main .max-w-6xl {
+  max-width: 72rem !important;
+}
