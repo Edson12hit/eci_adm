@@ -3572,3 +3572,33 @@ main .space-y-6 > div img {
   object-fit: cover !important;
   display: block !important;
 }
+/* Complemento de classes utilitárias para Diretoria e demais páginas */
+.flex-row {
+  flex-direction: row !important;
+}
+
+.items-start {
+  align-items: flex-start !important;
+}
+
+.justify-start {
+  justify-content: flex-start !important;
+}
+
+.shrink-0 {
+  flex-shrink: 0 !important;
+}
+
+.w-1\/2 {
+  width: 50% !important;
+}
+
+@media (min-width: 768px) {
+  .md\:flex-row {
+    flex-direction: row !important;
+  }
+
+  .md\:w-1\/2 {
+    width: 50% !important;
+  }
+}
