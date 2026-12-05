@@ -3488,3 +3488,13 @@ main .grid > div:first-child > .space-y-6 > div > div:first-child::after {
   height: 16px !important;
   background-color: #ffcc00 !important;
 }
+/* Barra horizontal dourada no topo azul da página de Governança */
+header .bg-\[\#ffcc00\],
+header .bg-\[\#fccc00\],
+section.bg-\#082567 [class*="bg-"],
+.hero-governanca [class*="divider"],
+.hero-governanca hr {
+  background-color: #ffcc00 !important;
+  opacity: 1 !important;
+  display: block !important;
+}
