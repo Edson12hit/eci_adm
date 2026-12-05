@@ -3429,3 +3429,19 @@ body.modal-open {
     padding-bottom: 2rem !important;
   }
 }
+/* Mantém o estilo dos cartões de Governança (sem borda fina externa) */
+main [class*="rounded-xl"][class*="shadow"],
+main div[class*="bg-white"][class*="rounded"] {
+  border: none !important;
+  background-color: #ffffff !important;
+  box-shadow: 0 8px 24px rgba(8, 37, 103, 0.08) !important;
+}
+
+/* Barra lateral esquerda azul (1.ª coluna) e dourada (2.ª coluna) */
+main .grid > div:first-child [class*="rounded-xl"] {
+  border-left: 5px solid #082567 !important;
+}
+
+main .grid > div:last-child [class*="rounded-xl"] {
+  border-left: 5px solid #fccc00 !important;
+}
