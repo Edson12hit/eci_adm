@@ -3660,3 +3660,29 @@ main .space-y-6 > div img {
 .opacity-10 {
   opacity: 0.1 !important;
 }
+/* Correção das linhas e acabamentos na secção da Diretoria */
+.page-header [class*="bg-secondary-container"],
+.page-header hr {
+  width: 3.5rem !important;
+  max-width: 3.5rem !important;
+  height: 3px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  background-color: #fccc00 !important;
+}
+
+/* Barra vertical amarela ao lado de "Mensagem do Presidente" */
+main h2,
+main h3 {
+  border-color: #fccc00 !important;
+}
+
+/* Faixa amarela na base do bloco da foto */
+main .lg\:w-2\/5 {
+  border-bottom: 4px solid #fccc00 !important;
+}
+
+/* Aspas decorativas mais discretas no canto superior direito */
+main .material-symbols-outlined {
+  color: rgba(148, 163, 184, 0.25) !important;
+}
